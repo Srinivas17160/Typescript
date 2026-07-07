@@ -1,3 +1,6 @@
 class Gold{
     
 }
+class Silver{
+    
+}
